@@ -14,7 +14,7 @@ Bitcoin is $47,165 on 7 December 2026, up 6.9% in a day but 63% below its $126,0
 
 ## How it works
 
-`main.py` (Python 3, stdlib only, no network) writes the forecast to `$MAKEFUN_OUTPUT_DIR/entry.txt` (791 characters). Run it with:
+`main.py` (Python 3, stdlib only, no network) writes the forecast to `$MAKEFUN_OUTPUT_DIR/entry.txt` (792 characters). Run it with:
 
 ```sh
 MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py
